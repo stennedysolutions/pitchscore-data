@@ -11,6 +11,17 @@
       "isCompleted": true,
       "homeGoals": 3,
       "awayGoals": 1
+    },
+    {
+      "id": 900002,
+      "date": "2026-10-28T20:00:00Z",
+      "opponent": "Chelsea",
+      "competition": "Carabao Cup",
+      "seasonStartYear": 2026,
+      "isHomeMatch": true,
+      "isCompleted": false,
+      "homeGoals": null,
+      "awayGoals": null
     }
   ],
   "overrides": []
