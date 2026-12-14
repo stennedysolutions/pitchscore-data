@@ -1,11 +1,27 @@
 {
   "version": 1,
- "additions": [],
+  "additions": [
+    {
+      "name": "Luke Chambers",
+      "position": "Defence",
+      "number": 44
+    },
+    {
+      "name": "Mor Talla Ndiaye",
+      "position": "Defence",
+      "number": 75
+    },
+    {
+      "name": "Jayden Danns",
+      "position": "Offence",
+      "number": 76
+    }
+  ],
   "inactiveAPIIDs": [
-  7873,
-  124824,
-  191154
-],
+    7873,
+    124824,
+    191154
+  ],
   "shirtNumbers": {},
   "aliases": {}
 }
