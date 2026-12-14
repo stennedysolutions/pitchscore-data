@@ -19,6 +19,17 @@
       "competition": "Carabao Cup",
       "seasonStartYear": 2026,
       "isHomeMatch": true,
+      "isCompleted": true,
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
+      "id": 900003,
+      "date": "2026-12-16T20:00:00Z",
+      "opponent": "Bournemouth",
+      "competition": "Carabao Cup",
+      "seasonStartYear": 2026,
+      "isHomeMatch": true,
       "isCompleted": false,
       "homeGoals": null,
       "awayGoals": null
