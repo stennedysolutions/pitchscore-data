@@ -30,6 +30,28 @@
       "competition": "Carabao Cup",
       "seasonStartYear": 2026,
       "isHomeMatch": true,
+      "isCompleted": true,
+      "homeGoals": 4,
+      "awayGoals": 2
+    },
+    {
+      "id": 900004,
+      "date": "2027-01-13T20:00:00Z",
+      "opponent": "Crystal Palace",
+      "competition": "Carabao Cup",
+      "seasonStartYear": 2026,
+      "isHomeMatch": true,
+      "isCompleted": false,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": 900005,
+      "date": "2027-02-03T20:00:00Z",
+      "opponent": "Crystal Palace",
+      "competition": "Carabao Cup",
+      "seasonStartYear": 2026,
+      "isHomeMatch": false,
       "isCompleted": false,
       "homeGoals": null,
       "awayGoals": null
